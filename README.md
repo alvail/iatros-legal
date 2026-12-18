@@ -37,4 +37,4 @@ GitHub Pages republishes within about a minute.
 - **Policy > App content > Privacy policy**: `https://alvail.github.io/iatros-legal/`
 - **Policy > App content > Data safety**, account deletion URL: `https://alvail.github.io/iatros-legal/delete-account.html`
 - Same section, optional URL for deleting some data only: the same deletion page, which also covers partial deletion.
-- **Store settings > Store listing contact details**: email `alex.sifel@gmail.com`
+- **Store settings > Store listing contact details**: email `sidera.app.support@gmail.com`
